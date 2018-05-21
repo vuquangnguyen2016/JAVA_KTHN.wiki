@@ -13,7 +13,7 @@
   * Kieu du lieu: int, double
   * Doi String -> Integer = Integer.parseInt(string);
   * Xuat = setText(String.format("%f",number)
-'''
+``
 public void actionPerformed(ActionEvent e) {
 				double a,b,ketqua;
 				a=Double.parseDouble(txtso1.getText());
@@ -21,8 +21,10 @@ public void actionPerformed(ActionEvent e) {
 				ketqua=a*b;
 				txtketqua.setText(String.format("%f", ketqua));
 			}
-'''
 
+
+
+``
  
 
  
