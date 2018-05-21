@@ -13,7 +13,7 @@
   * Kieu du lieu: int, double
   * Doi String -> Integer = Integer.parseInt(string);
   * Xuat = setText(String.format("%f",number)
-`
+```java
 public void actionPerformed(ActionEvent e) {
 				double a,b,ketqua;
 				a=Double.parseDouble(txtso1.getText());
@@ -24,7 +24,20 @@ public void actionPerformed(ActionEvent e) {
 
 
 
-`
+```
+
+```java
+
+// XUAT HO TEN
+JButton btnxuat = new JButton("xuat");
+		btnxuat.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				String hoten=txthoten.getText();
+				lblketqua.setText("CHAO"+hoten+"CAM ON");
+			}
+		});
+		btnxuat.setBounds(119, 146, 89, 23);
+```
  
 
  
