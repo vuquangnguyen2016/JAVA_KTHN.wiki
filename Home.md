@@ -167,3 +167,34 @@ public class vidu3 {
 
 }
 ```
+
+#### Scanner String
+```java
+import java.util.Scanner;
+
+
+public class vidu3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		final float pi=3.14f;
+		float bk,dt,cv;
+		String ten;
+		Scanner scan = new Scanner(System.in);
+		
+		System.out.println("NHAP TEN = ");
+		ten=scan.nextLine();
+		System.out.println("CHAO BAN "+ ten +" DA DEN DAY VOI TOI");
+		
+		System.out.println("NHAP BAN KINH = ");
+		
+		bk=scan.nextFloat();
+		cv = 2*pi*bk;
+		dt=pi*bk*bk;
+		System.out.println(String.format("CHU VI  =  %.4f, Dien tich  = %.4f",cv,dt));
+		
+		
+	}
+
+}
+```
