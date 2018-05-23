@@ -57,7 +57,7 @@ public class Vd2 {
 
 }
 ``` java
-## CHUYEN DOI KIEU DU LIEU
+/* CHUYEN DOI KIEU DU LIEU */
 package thucHanh;
 
 public class Vd1 {
