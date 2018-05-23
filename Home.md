@@ -144,3 +144,59 @@ public class Vd4_HinhTron {
 }
 ```
 
+#### Scanner -> Input
+```java
+package thucHanh;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.Scanner;
+
+public class Vd4_HinhTron {
+
+	public static void main(String[] args) {
+		float bk,cv,dt;
+		final float PI=3.14f;
+		//BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		Scanner scan = new Scanner(System.in);
+		System.out.print("Nhap ban kinh: ");
+		try {
+			//bk = Float.parseFloat(br.readLine());
+			bk = scan.nextFloat();
+			//cv = bk*2*(float)3.14;
+			//dt = bk*bk*3.14f;
+			cv = bk*2*PI;
+			dt = bk*bk*PI;
+			System.out.println(String.format("Chu vi: %.2f, Dien tich: %.2f",cv,dt));
+		} catch (NumberFormatException e) {
+			e.printStackTrace();
+		}
+	}
+
+}
+```
+
+```java
+package thucHanh;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.Scanner;
+
+public class Vd3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String hoTen;
+		//BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		Scanner scan = new Scanner(System.in);
+		System.out.print("Nhap ho ten: ");
+		//hoTen = br.readLine();
+		hoTen = scan.nextLine();
+		System.out.println("Chao ban "+hoTen+" den voi lap trinh Java Console!");
+	}
+
+}
+```
