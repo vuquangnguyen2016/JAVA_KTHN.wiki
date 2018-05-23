@@ -88,4 +88,59 @@ public class Vd1 {
 ```
 
 
+#### BufferReader in Java Console
+```java
+package thucHanh;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+
+public class Vd3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String hoTen;
+		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		System.out.print("Nhap ho ten: ");
+		try {
+			hoTen = br.readLine();
+			System.out.println("Chao ban "+hoTen+" den voi lap trinh Java Console!");
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+	}
+
+}
+```java
+// TINH CHU VI VA DIEN TICH HINH TRON
+package thucHanh;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+
+public class Vd4_HinhTron {
+
+	public static void main(String[] args) {
+		float bk,cv,dt;
+		final float PI=3.14f;
+		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		System.out.print("Nhap ban kinh: ");
+		try {
+			bk = Float.parseFloat(br.readLine());
+			//cv = bk*2*(float)3.14;
+			//dt = bk*bk*3.14f;
+			cv = bk*2*PI;
+			dt = bk*bk*PI;
+			System.out.println(String.format("Chu vi: %.2f, Dien tich: %.2f",cv,dt));
+		} catch (NumberFormatException e) {
+			e.printStackTrace();
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+	}
+
+}
+```
 
