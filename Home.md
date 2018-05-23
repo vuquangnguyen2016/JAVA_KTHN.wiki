@@ -4,7 +4,7 @@
   * Cai JDK va JRE
 2. ### Bat dau Project
 
- 1. *Nhắc lệnh* Ctrl+M -> Gõ
+ 1. *Nhắc lệnh* Ctrl+Spacebar -> Gõ
  2. *JFrame*
   * New -> JFrame
   * AbsoluteLayout
