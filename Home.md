@@ -124,20 +124,20 @@ public class Vd4_HinhTron {
 
 	public static void main(String[] args) {
 		float bk,cv,dt;
-		final float PI=3.14f;
+		final float PI=3.14f; //3.14 la kieu double -> chuyen double -> float: 3.14f hoac (float)3.14
 		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 		System.out.print("Nhap ban kinh: ");
 		try {
 			bk = Float.parseFloat(br.readLine());
 			//cv = bk*2*(float)3.14;
 			//dt = bk*bk*3.14f;
-			cv = bk*2*PI;
-			dt = bk*bk*PI;
+			cv = bk*2*PI; // tinh chu vi
+			dt = bk*bk*PI; // tinh dien tich
 			System.out.println(String.format("Chu vi: %.2f, Dien tich: %.2f",cv,dt));
-		} catch (NumberFormatException e) {
+		} catch (NumberFormatException e) { // kiem  dinh so nhap vao co dung khong
 			e.printStackTrace();
 		} catch (IOException e) {
-			e.printStackTrace();
+			e.printStackTrace(); // kiem dinh nhap vao
 		}
 	}
 
