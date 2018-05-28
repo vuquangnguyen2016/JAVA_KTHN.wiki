@@ -317,3 +317,117 @@ public class Vd2 {
 }
 ```
 
+```java
+
+// THUC HANH NHAP TIM SO LON NHAT
+
+import java.util.Scanner;
+
+
+public class Solonnhat {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner scan = new Scanner(System.in);
+		int a,b,c,max=0;
+		
+		
+			
+			System.out.print("NHAP GIA TRI  a = ");
+			a = scan.nextInt();
+			
+			System.out.print("NHAP GIA TRI  b = ");
+			b = scan.nextInt();
+			
+			System.out.print("NHAP GIA TRI  c = ");
+			c = scan.nextInt();
+	
+			if (max <= b)
+				max = b;
+			if (max <= c)
+				max = c;
+			System.out.println(String.format("SO LON NHAT là %d", max));
+	}
+	
+}
+```
+
+```JAVA
+package thucHanh;
+
+import java.util.Scanner;
+
+public class Vd2 {
+
+	public static void main(String[] args) {
+		int so;
+		Scanner scan = new Scanner(System.in);
+		System.out.print("Nhap mot so (0-3): ");
+		so = scan.nextInt();
+
+		String cs = "";
+
+		//dang 1: if...
+//		if(so==0)
+//			cs = "khong";
+//		if(so==1)
+//			cs="mot";
+//		if(so==2)
+//			cs="hai";
+//		if(so==3)
+//			cs="ba";
+//		if(so<0 || so>3)
+//			cs="khong biet";
+
+		
+		//dang 2: if...else...
+//		if(so==0)
+//			cs="khong";
+//		else
+//			if(so==1)
+//				cs="mot";
+//			else
+//				if(so==2)
+//					cs="hai";
+//				else
+//					if(so==3)
+//						cs="ba";
+//					else
+//						cs="khong biet";
+
+		//dang 3: if...else if...else...
+//		if(so==0)
+//			cs="khong";
+//		else if(so==1)
+//			cs="mot";
+//		else if(so==2)
+//			cs="hai";
+//		else if(so==3)
+//			cs="ba";
+//		else
+//			cs="khong biet";
+
+		//dung switch
+		switch(so) {
+			case 0:
+				cs="khong";
+				break;
+			case 1:
+				cs="mot";
+				break;
+			case 2:
+				cs="hai";
+				break;
+			case 3:
+				cs="ba";
+				break;
+			default:
+				cs="khong biet";
+				break;
+		}
+		System.out.println("Chu so la: "+cs);
+	}
+
+}
+```
+
