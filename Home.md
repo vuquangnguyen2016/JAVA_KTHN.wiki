@@ -469,3 +469,60 @@ public class tiendien {
 }
 ```
 
+```java
+import java.util.Scanner;
+
+
+public class thattinh {
+	public static void main(String[] args) {
+		int tinh;
+		Scanner scan = new Scanner(System.in);
+		System.out.println("NHAP Chi so tinh yeu");
+		String ketqua="";
+		tinh=scan.nextInt();
+		switch (tinh) {
+		 
+		case 0: 
+			ketqua="May chua biet yeu";
+			break;
+		case 1: 
+			ketqua="may con con nit thoi!";
+			break;
+		case 2:
+			ketqua="Moi yeu a! Thoi tim hieu nguoi may thich di!";
+			break;
+		case 3:
+			ketqua="Cung ngon! Ca nay tao chua co ranh!";
+			break;
+		case 4:
+			ketqua="cung duoc duoc! Rang co gang di nha!";
+			break;
+		case 5:
+			ketqua="Sau mot thoi gian yeu duong vay? May biet hon gi nua khong?";
+			break;
+		case 6:
+			ketqua="Trong vong 2 thang nua tui may dung co manh dong nha!";
+			break;
+		case 7:
+			ketqua="co tinh yeu nhung con su nghiep nua do may! An yeu hoai!";
+			break;
+		case 8:
+			ketqua="Chuc tui may tram nam hanh phuc";
+			break;
+		case 9: 
+			ketqua="Thoi tao chua den trinh do nay! Tao chi biet tui may yeu nhau qua muc roi";
+			break;
+		case 10:
+			ketqua="Dinh cao cua tinh yeu! Tao ham mo tui may!";
+			break;
+		default:
+			ketqua="Tui may lam cai gi the!";
+			break;			
+			
+		}
+		 System.out.println("Ket qua tinh yeu cua 2 dua la "+ketqua);
+		
+		
+	}
+}
+```
