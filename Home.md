@@ -203,5 +203,5 @@ public class vidu3 {
 ```
 ### BUOI 3
 ```java
-\\ OK
+// OK
 ```
