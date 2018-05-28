@@ -2,6 +2,7 @@
 [VIDEO HUONG DAN](https://www.youtube.com/watch?v=wuodKm1XWWE)
 
 [VIDEO HUONG DAN](https://www.youtube.com/watch?v=--GSCauCBlM)
+[![JAVA](http://img.youtube.com/vi/VAxbv0M7-Ow/0.jpg)](http://www.youtube.com/watch?v=VAxbv0M7-Ow "LAP TRINH JAVA")
 1. Moi truong phat trien
   * Cai Eclipse
   * Cai JDK va JRE
