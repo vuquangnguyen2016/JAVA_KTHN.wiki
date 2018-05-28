@@ -430,4 +430,42 @@ public class Vd2 {
 
 }
 ```
+```java
+// SO TIEN DIEN
+import java.util.Scanner;
+
+
+public class tiendien {
+	public static void main(String[] args) {
+		//1: 0 - 50 : 1388
+		// 2: 51 - 100: 1433
+		// 3: 101- 200: 1660
+		// 4: 201 - 300: 2082
+		// 5: 301 - 400: 2324
+		//6 : 401 - infinity: 2399
+		
+		int kwh,tien;
+		Scanner scan = new Scanner (System.in);
+		System.out.println("Nhap so kWh = ");
+		kwh = scan.nextInt();
+		if (kwh >=0 && kwh <=50)
+			tien = 1388 * kwh;
+		else if (kwh <=100)
+			tien = 1433*kwh;
+		else if (kwh <=200)
+			tien = 1600*kwh;
+		else if (kwh <=300)
+			tien =2082*kwh;
+		else if (kwh <=400)
+			tien = 2324*kwh;
+		else
+			tien = 2399*kwh;
+		System.out.println(String.format("So tien = %d",tien));
+			
+		
+		
+	}
+
+}
+```
 
