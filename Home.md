@@ -201,7 +201,37 @@ public class vidu3 {
 
 }
 ```
-### BUOI 3
+## BUOI 3
 ```java
-// OK
+// TINH TOAN TREN JAVA
+// TOAN TU
+package thucHanh;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+
+public class Vd2 {
+
+	public static void main(String[] args) {
+		//nam nhuan : la nam chia het cho 400 hoac la nam chia het 4 va khong chia het cho 100
+		//-> nam nhuan thi thang 2 co 29 ngay va nam co 366 ngay
+		int nam;
+		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		System.out.print("Nhap nam: "); //2000
+		try {
+			nam = Integer.parseInt(br.readLine());
+			if(nam%400==0 || (nam%4==0 && nam%100!=0))
+				System.out.println(String.format("Nam %d la nam nhuan",nam));
+			else
+				System.out.println(String.format("Nam %d khong phai nam nhuan",nam));
+		} catch (NumberFormatException e) {
+			System.out.println("So nhap khong hop kieu");
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+	}
+
+}
+
 ```
