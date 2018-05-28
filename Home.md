@@ -235,3 +235,85 @@ public class Vd2 {
 }
 
 ```
+
+```java
+// PHAN BAI LAM 
+
+import java.util.Scanner;
+
+public class namnhuan {
+	public static void main(String[] args) {
+		int nam;
+		Scanner scan = new Scanner(System.in);
+		System.out.println("NHAP NAM = ");
+		nam = scan.nextInt();
+		if (nam%400 == 0 || (nam%4==0 && nam%100!=0))
+			System.out.println(String.format("NAM %d la nam nhuan",nam));
+		else
+			System.out.println(String.format("NAM %d khong la nam nhuan",nam));
+	}
+
+}
+```
+
+```java
+package thucHanh;
+
+import java.util.Scanner;
+
+public class Vd2 {
+
+	public static void main(String[] args) {
+		int so;
+		Scanner scan = new Scanner(System.in);
+		System.out.print("Nhap mot so (0-3): ");
+		so = scan.nextInt();
+
+		String cs = "";
+
+		//dang 1: if...
+//		if(so==0)
+//			cs = "khong";
+//		if(so==1)
+//			cs="mot";
+//		if(so==2)
+//			cs="hai";
+//		if(so==3)
+//			cs="ba";
+//		if(so<0 || so>3)
+//			cs="khong biet";
+
+		
+		//dang 2: if...else...
+//		if(so==0)
+//			cs="khong";
+//		else
+//			if(so==1)
+//				cs="mot";
+//			else
+//				if(so==2)
+//					cs="hai";
+//				else
+//					if(so==3)
+//						cs="ba";
+//					else
+//						cs="khong biet";
+
+		//dang 3: if...else if...else...
+		if(so==0)
+			cs="khong";
+		else if(so==1)
+			cs="mot";
+		else if(so==2)
+			cs="hai";
+		else if(so==3)
+			cs="ba";
+		else
+			cs="khong biet";
+		
+		System.out.println("Chu so la: "+cs);
+	}
+
+}
+```
+
