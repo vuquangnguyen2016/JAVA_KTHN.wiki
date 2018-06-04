@@ -529,3 +529,10 @@ public class thattinh {
 	}
 }
 ```
+
+
+# Bai 05 - JAVA - for loop
+```java
+
+
+```
