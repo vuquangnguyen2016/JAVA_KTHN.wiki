@@ -673,3 +673,59 @@ public class Vd1 {
 
 }
 ```
+
+```java
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import java.util.Date;
+import java.util.Scanner;
+
+
+
+
+public class bai6 {
+
+	public static void main(String[] args) {
+		
+		// TODO Auto-generated method stub
+		Date homnay= new Date();
+//		System.out.println("HOM NAY : "+homnay);
+		
+		Scanner scan = new Scanner(System.in);
+		System.out.print("NGAY HOM KIA = ");
+		String ngay;
+		ngay =scan.nextLine();
+		SimpleDateFormat df = new SimpleDateFormat("dd.MM.yyyy");
+		
+//		System.out.println("NGAY SINH NHAT CUA BAN LA "+ngay);
+//		
+//		SimpleDateFormat df = new SimpleDateFormat("yyyy.MM.dd - hh.mm.ss");
+//		System.out.println("HOM NAY la ngay "+df.format(homnay));
+		
+	
+				try {
+					Date ngay_homkia = df.parse(ngay);
+					System.out.println("NGAY HOM KIA LA " +df.format(ngay_homkia));
+					int  thu,ngay_1, thang_1,nam_1;
+					
+					Calendar timhieu = Calendar.getInstance();
+					timhieu.setTime(ngay_homkia);
+					
+					ngay_1 = timhieu.get(Calendar.DAY_OF_MONTH);
+					thang_1=timhieu.get(Calendar.MONTH)+1;
+					nam_1=timhieu.get(Calendar.YEAR);
+					thu = timhieu.get(Calendar.DAY_OF_WEEK);
+					System.out.println("THU  "+thu+" Ngay "+ngay_1+" Thang "+thang_1+" Nam "+nam_1);
+							
+				} catch (ParseException e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+				
+		
+	}
+
+}
+
+```
