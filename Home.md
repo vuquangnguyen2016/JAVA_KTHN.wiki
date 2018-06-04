@@ -570,3 +570,29 @@ public class thattinh {
 			}
 		});
 ```
+
+```Java
+		btnKiemTra.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				int x, l;
+				x = Integer.parseInt(txtX.getText());
+				l=2;
+				if(x>=2) {
+					for(int i=2; i<=Math.sqrt(x); i++)
+						if(x%i==0) {
+							l++;
+							break;
+						}
+				}
+				else
+					l=3;
+							
+				if(l==2)
+					txtKetQua.setText("Là số NT");
+				else
+					txtKetQua.setText("Không phải số NT");
+				
+			}
+		});
+
+```
