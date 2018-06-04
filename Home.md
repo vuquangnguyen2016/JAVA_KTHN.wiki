@@ -533,6 +533,40 @@ public class thattinh {
 
 # Bai 05 - JAVA - for loop
 ```java
+		btnTinhS.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent arg0) {
+				int n;
+				double x, A1,A2;
+				n = Integer.parseInt(txtN.getText());
+				x = Double.parseDouble(txtX.getText());
+				
+				A1=1;
+				for(int i=1; i<=n; i++)
+					A1*=(x*x + x + 1);
+
+				A2=1;
+				for(int i=1; i<=n; i++)
+					A2*=(x*x - x + 1);
+				
+				txtS.setText(String.format("%f", A1+A2));
+			}
+		});
 
 
+```
+```java
+		btnTinhS.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent arg0) {
+				int n;
+				double x, S;
+				n = Integer.parseInt(txtN.getText());
+				x = Double.parseDouble(txtX.getText());
+				
+				S=1;
+				for(int i=1; i<=n; i++)
+					S*=(x*x +1);
+				
+				txtS.setText(String.format("%f", S));
+			}
+		});
 ```
