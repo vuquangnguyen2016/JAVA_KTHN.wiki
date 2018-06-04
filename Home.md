@@ -595,4 +595,37 @@ public class thattinh {
 			}
 		});
 
+
+
+```
+# BAI 06 - THU VIEN
+```
+package thucHanh;
+
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+public class Vd1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Date homNay = new Date();
+		System.out.println("Hom nay : "+homNay);
+		
+		SimpleDateFormat df = new SimpleDateFormat("dd/MM/yyyy");
+		System.out.println("Hom nay : "+df.format(homNay));
+		
+		String ngay = "18/12/1993";
+		try {
+			Date ngaySN = df.parse(ngay);
+			System.out.println("Ngay sinh : "+ngaySN);
+		} catch (ParseException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}
+
 ```
