@@ -629,3 +629,47 @@ public class Vd1 {
 }
 
 ```
+
+### THU VIEN CALENDAR
+```java
+package thucHanh;
+
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import java.util.Date;
+
+public class Vd1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Date homNay = new Date();
+		System.out.println("Hom nay : "+homNay);
+		
+		SimpleDateFormat df = new SimpleDateFormat("dd/MM/yyyy");
+		System.out.println("Hom nay : "+df.format(homNay));
+		
+		String ngay = "18/12/1993";
+		try {
+			Date ngaySN = df.parse(ngay);
+			System.out.println("Ngay sinh : "+ngaySN);
+			
+			Calendar lich = Calendar.getInstance();
+			lich.setTime(ngaySN);
+			
+			int day, month, year;
+			day = lich.get(Calendar.DAY_OF_MONTH);
+			month = lich.get(Calendar.MONTH);
+			year = lich.get(Calendar.YEAR);
+			
+			System.out.println(String.format("day = %d",day));
+			System.out.println(String.format("month = %d",month));
+			System.out.println(String.format("year = %d",year));
+		} catch (ParseException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}
+```
