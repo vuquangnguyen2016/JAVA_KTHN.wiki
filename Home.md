@@ -753,3 +753,192 @@ public class BT7_1 {
 }
 
 ```
+
+
+```java
+import java.util.Scanner;
+
+
+public class Bai71 {
+
+	
+	
+		
+	}
+  private static double tinhS(int n , double x) {
+	  double  S1=1,S2=1;
+	  for (int i =1;i<=n;i++)
+		  S1*=(x*x+x+1);
+	  for (int i =1;i<=n;i++)
+		  S2*=(x*x-x+1);
+	  return S1+S2;
+	  
+	
+}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		
+		Scanner scan = new Scanner(System.in);
+		
+		
+		double x;
+		int n;
+		System.out.print("nhap n  = ");
+		n=scan.nextInt();		
+		System.out.print("nhap x = ");
+		x = scan.nextDouble();
+		
+//		System.out.println("S luy thua = "+tinhtong(n,x));
+		System.out.println("S = S1 +S2 ="+tinhS(n,x));
+	}
+
+}
+
+```
+
+```java
+# kiem tra tam giac
+
+package baiTap;
+
+import java.awt.BorderLayout;
+import java.awt.EventQueue;
+
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+import javax.swing.border.EmptyBorder;
+import javax.swing.JLabel;
+import javax.swing.JOptionPane;
+import javax.swing.JTextField;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
+
+public class FrmBT7_3 extends JFrame {
+
+	private JPanel contentPane;
+	private JTextField txtA;
+	private JTextField txtB;
+	private JTextField txtC;
+	private JTextField txtTamGiac;
+	private JTextField txtLoai;
+
+	/**
+	 * Launch the application.
+	 */
+	public static void main(String[] args) {
+		EventQueue.invokeLater(new Runnable() {
+			public void run() {
+				try {
+					FrmBT7_3 frame = new FrmBT7_3();
+					frame.setVisible(true);
+				} catch (Exception e) {
+					e.printStackTrace();
+				}
+			}
+		});
+	}
+
+	/**
+	 * Create the frame.
+	 */
+	private boolean laTamGiac(int a, int b, int c) {
+		if(a+b>c && b+c>a && a+c>b)
+			return true;
+		else
+			return false;
+	}
+	
+	private String loaiTamGiac(int a, int b, int c) {
+		String ltg="";
+		if(a==b && b==c && c==a)
+			return "Tam giác đều";
+		else if(a==b||b==c||c==a)
+			return "Tam giác cân";
+		else if(a*a+b*b==c*c || b*b+c*c==a*a || a*a+c*c==b*b)
+			return "Tam giác vuông";
+		else
+			return "Tam giác thường";
+		
+	}
+	
+	public FrmBT7_3() {
+		setTitle("B\u00E0i t\u1EADp 7.3");
+		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		setBounds(100, 100, 369, 300);
+		contentPane = new JPanel();
+		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
+		setContentPane(contentPane);
+		contentPane.setLayout(null);
+		
+		JLabel lblNewLabel = new JLabel("a");
+		lblNewLabel.setBounds(75, 22, 46, 14);
+		contentPane.add(lblNewLabel);
+		
+		txtA = new JTextField();
+		txtA.setBounds(164, 19, 86, 20);
+		contentPane.add(txtA);
+		txtA.setColumns(10);
+		
+		JLabel lblNewLabel_1 = new JLabel("b");
+		lblNewLabel_1.setBounds(75, 59, 46, 14);
+		contentPane.add(lblNewLabel_1);
+		
+		txtB = new JTextField();
+		txtB.setBounds(164, 59, 86, 20);
+		contentPane.add(txtB);
+		txtB.setColumns(10);
+		
+		JLabel lblNewLabel_2 = new JLabel("c");
+		lblNewLabel_2.setBounds(75, 100, 46, 14);
+		contentPane.add(lblNewLabel_2);
+		
+		txtC = new JTextField();
+		txtC.setBounds(164, 97, 86, 20);
+		contentPane.add(txtC);
+		txtC.setColumns(10);
+		
+		JButton btnKiemTra = new JButton("Ki\u1EC3m tra");
+		btnKiemTra.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent arg0) {
+				int a, b, c;
+				try {
+					a =Integer.parseInt(txtA.getText());
+					b =Integer.parseInt(txtB.getText());
+					c =Integer.parseInt(txtC.getText());
+					boolean laTG = laTamGiac(a,b,c);
+					txtTamGiac.setText(laTG?"Hợp lệ":"Không hợp lệ");
+					if(laTG)
+						txtLoai.setText(loaiTamGiac(a, b, c));
+					else
+						txtLoai.setText(null);
+				}catch(Exception e) {
+					JOptionPane.showMessageDialog(rootPane, "Kiểu dữ liệu nhập không hợp lệ");
+				}
+				
+			}
+		});
+		btnKiemTra.setBounds(125, 143, 111, 23);
+		contentPane.add(btnKiemTra);
+		
+		JLabel lblNewLabel_3 = new JLabel("Tam gi\u00E1c");
+		lblNewLabel_3.setBounds(75, 186, 79, 14);
+		contentPane.add(lblNewLabel_3);
+		
+		txtTamGiac = new JTextField();
+		txtTamGiac.setBounds(164, 183, 86, 20);
+		contentPane.add(txtTamGiac);
+		txtTamGiac.setColumns(10);
+		
+		JLabel lblNewLabel_4 = new JLabel("Lo\u1EA1i");
+		lblNewLabel_4.setBounds(75, 228, 68, 14);
+		contentPane.add(lblNewLabel_4);
+		
+		txtLoai = new JTextField();
+		txtLoai.setBounds(164, 225, 140, 20);
+		contentPane.add(txtLoai);
+		txtLoai.setColumns(10);
+	}
+}
+```
