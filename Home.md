@@ -1032,3 +1032,116 @@ public class Bai71 {
 
 ```
 
+```java
+import java.math.MathContext;
+import java.util.Scanner;
+
+
+public class Bai71 {
+
+	
+	
+		
+	
+  private static double tinhS(int n , double x) {
+	  double  S1=1,S2=1;
+	  for (int i =1;i<=n;i++)
+		  S1*=(x*x+x+1);
+	  for (int i =1;i<=n;i++)
+		  S2*=(x*x-x+1);
+	  return S1+S2;
+	  
+	
+}
+  
+  private static boolean kiemtratamgiac (double a, double b, double c) {
+	 if (a+b<c || a +c <b || b+c<a  )
+		 return false;
+	 else
+		 return true;
+	
+}
+  
+  public static String loaitamgiac(double a, double b, double c) {
+	  if (a==b && a==c&&b==c)
+		  return "tam giac deu";
+	  else if (a==b || a==c||b==c)
+		  return "tam giac can";
+	  else if (a*a == b*b+c*c||b*b == a*a+c*c||c*c == a*a+b*b)
+		  return "tam giac vuong";
+	  else
+		  return "tam giac";
+	  
+	
+}
+  
+  public static boolean ktsonguyento(int a) {
+	 boolean ketqua=true;
+	  if (a>=2){
+		  for (int i=2;i<=Math.sqrt(a);i++)
+				 if (a%i==0)
+					 {
+					 	ketqua=false;
+					 	break;					 	
+					 }		  	  
+	  }
+	  else
+		  ketqua =false;
+	return ketqua;
+	 
+	  	
+	
+}
+  public static int tongsonguyento(int a) {
+	  
+	int s  = 0;
+	for (int i=2;i<=a;i++)
+		if (ktsonguyento(i))
+			s+=i;
+		
+	return s;
+}
+  
+  
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		
+//		Scanner scan = new Scanner(System.in);
+//		
+//		
+//		double x;
+//		int n;
+//		System.out.print("nhap n  = ");
+//		n=scan.nextInt();		
+//		System.out.print("nhap x = ");
+//		x = scan.nextDouble();
+//		
+//		System.out.println("S luy thua = "+tinhtong(n,x));
+//		System.out.println("S = S1 +S2 ="+tinhS(n,x));
+		
+//		double a , b,c;
+//		Scanner scan =new Scanner(System.in);
+//		System.out.println("a = ");
+//		a=scan.nextDouble();
+//	
+//		System.out.println("b = ");
+//		b=scan.nextDouble();
+//		
+//		System.out.println("c = ");
+//		c = scan.nextDouble();
+//		
+//		if (kiemtratamgiac(a,b,c))
+//			System.out.println(loaitamgiac(a,b,c));
+//		else
+//			System.out.println("KHONG HOP LE");
+		System.out.println(tongsonguyento(10));
+		
+			
+	
+		
+	}
+}
+
+
+```
