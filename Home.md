@@ -729,3 +729,27 @@ public class bai6 {
 }
 
 ```
+
+
+## Buoi 7 - Function
+``` java
+package baiTap;
+
+public class BT7_1 {
+	private static double tinhS(int n, double x) {
+		double S = 1;
+		for(int i=1; i<=n; i++)
+			S*=x*x + 1;
+		return S;
+	}
+
+	public static void main(String[] args) {
+		double S = tinhS(2,3);
+		System.out.println("S = "+S);
+		
+		double S2 = Math.pow((3*3+1), 2);
+		System.out.println("S2 = "+S2);
+	}
+}
+
+```
