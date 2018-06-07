@@ -1147,7 +1147,7 @@ public class Bai71 {
 ```
 
 ```java
-\\ kiem tra so nguyen to
+//kiem tra so nguyen to
 public class Songuyento {
 	private static boolean ktsonguyento(int n) {
 		boolean kt=true;
