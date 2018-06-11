@@ -1180,3 +1180,124 @@ public class Songuyento {
 	}
 }
 ```
+```java
+package thucHanh;
+
+import java.util.Scanner;
+
+public class DocSo {
+
+	private static String doc1So(int so) {
+		switch(so) {
+		case 0:
+			return "khong";
+		case 1:
+			return "mot";
+		case 2:
+			return "hai";
+		case 3:
+			return "ba";
+		case 4:
+			return "bon";
+		case 5:
+			return "nam";
+		case 6:
+			return "sau";
+		case 7:
+			return "bay";
+		case 8:
+			return "tam";
+		case 9:
+			return "chin";
+		default:
+			return "khong biet";
+		}
+	}
+	private static String doc3So(int so) {
+		int ht,hc,hd;
+		//so = 123
+		ht = so/100;	//1
+		hc = so%100/10; //2
+		hd = so%100%10;	//3
+		if(ht==0)
+			if(hc==0)
+				return doc1So(hd);
+			else
+				return doc1So(hc) + " muoi "+ doc1So(hd);
+		else
+			return doc1So(ht) + " tram " + doc1So(hc) + " muoi "+ doc1So(hd);
+	}
+	
+	public static void main(String[] args) {
+		int so=0;
+		do {
+			Scanner scan = new Scanner(System.in);
+			System.out.print("Nhap 1 so (0-999): ");
+			try {
+				so = scan.nextInt();
+			}catch(Exception ex) {
+				System.out.println("\tSo nhap khong hop kieu\n");
+				continue;
+			}
+			if(so<0||so>999)
+				System.out.println("\tSo nhap phai tu 0 den 9\n");
+		}
+		while(so<0||so>999);
+		System.out.println("Chu so la: "+doc3So(so));
+	}
+
+}
+
+```
+
+
+```java
+
+package thucHanh;
+
+import java.util.Scanner;
+
+public class DocSo {
+
+	private static String doc1So(int so) {
+		switch(so) {
+		case 0:
+			return "khong";
+		case 1:
+			return "mot";
+		case 2:
+			return "hai";
+		case 3:
+			return "ba";
+		case 4:
+			return "bon";
+		case 5:
+			return "nam";
+		case 6:
+			return "sau";
+		case 7:
+			return "bay";
+		case 8:
+			return "tam";
+		case 9:
+			return "chin";
+		default:
+			return "khong biet";
+		}
+	}
+	public static void main(String[] args) {
+		int so=0;
+		do {
+			Scanner scan = new Scanner(System.in);
+			System.out.print("Nhap 1 so (0-9): ");
+			so = scan.nextInt();
+			if(so<0||so>9)
+				System.out.println("\tSo nhap phai tu 0 den 9\n");
+		}
+		while(so<0||so>9);
+		System.out.println("Chu so la: "+doc1So(so));
+	}
+
+}
+
+```
