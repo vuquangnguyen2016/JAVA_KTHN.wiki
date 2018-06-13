@@ -1503,3 +1503,33 @@ public class Vd1 {
 
 }
 ```
+
+
+```java
+
+package baiTap;
+
+import java.util.Random;
+import java.util.Scanner;
+
+public class BT9_2 {
+
+	public static void main(String[] args) {
+		boolean trangThai=true;
+		String chon;
+		Scanner scan = new Scanner(System.in);
+		do {
+			System.out.print("Chon (q,s,p,t): ");
+			chon = scan.nextLine();
+			Random rd = new Random();
+			int mayChon = rd.nextInt(3)+1; //0 1 2 -> 1 2 3
+			System.out.println("May chon: "+mayChon);
+			if(chon.equals("q"))
+				trangThai=false;
+		}while(trangThai);
+	}
+
+}
+
+
+```
